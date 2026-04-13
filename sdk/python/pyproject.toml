@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=82.0.1", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -13,7 +13,7 @@ authors = [
   { name = "AgentMsg Maintainers" }
 ]
 dependencies = [
-  "httpx>=0.26,<1"
+  "httpx>=0.28.1,<1"
 ]
 keywords = ["agentmsg", "messaging", "ai", "agents"]
 classifiers = [
