@@ -42,12 +42,12 @@
   },
   "dependencies": {
     "ws": "^8.16.0",
-    "axios": "^1.6.5",
+    "axios": "^1.15.0",
     "eventemitter3": "^5.0.1"
   },
   "devDependencies": {
-    "typescript": "^5.3.3",
-    "@types/node": "^20.11.5",
+    "typescript": "^6.0.2",
+    "@types/node": "^25.6.0",
     "@types/ws": "^8.5.10"
   }
 }
